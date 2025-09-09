@@ -175,6 +175,21 @@
 // ---------------------------------------------------------------------
 
 // Q7. Can't understan how to solve.
+// -----------------------------------
+
+// var secretNumber = 7;
+
+// var userGuess = +prompt("Guess the secret number (1 to 10):");
+
+// if (userGuess === secretNumber) {
+//   document.write("Bingo! Correct answer");
+// } else if (userGuess + 1 === secretNumber) {
+//   document.write("Close enough to the correct answer");
+// } else {
+//   document.write("Try again!");
+// }
+
+// ---------------------------------------------------------------------
 
 // Q8. Code is Working
 // -----------------------------------
@@ -300,7 +315,95 @@
 
 // ---------------------------------------------------------------------
 
+// Q3. Code is Working
 
+// -----------------------------------
+
+// var number = +prompt("Enter Number");
+
+// if (number > 0) {
+//   document.write("The number is positive.");
+// } else if (number < 0) {
+//   document.write("The number is negative.");
+// } else {
+//   document.write("The number is zero.");
+// }
+
+// ---------------------------------------------------------------------
+
+// Q4. Code is Working
+
+// -----------------------------------
+
+// var char = prompt("Enter a single character:");
+
+// if (
+//   char === "a" ||
+//   char === "e" ||
+//   char === "i" ||
+//   char === "o" ||
+//   char === "u"
+// ) {
+//   document.write(true);
+// } else {
+//   document.write(false);
+// }
+
+// ---------------------------------------------------------------------
+
+// Q5. Code is Working
+
+// -----------------------------------
+// var correctPassword = "Jawan-Pakistan";
+
+// var userPassword = prompt("Enter your password:");
+
+// if (!userPassword) {
+//   alert("Please enter your password");
+// } else if (userPassword === correctPassword) {
+//   document.write(
+//     "Correct! The password you entered matches the original password"
+//   );
+// } else {
+//   document.write("Incorrect password");
+// }
+
+// ---------------------------------------------------------------------
+
+// Q6. Code is Working
+
+// -----------------------------------
+// var greeting;
+// var hour = 13;
+
+// if (hour < 18) {
+//   greeting = "Good day";
+// } else {
+//   greeting = "Good evening";
+// }
+
+// document.write(greeting);
+
+// ---------------------------------------------------------------------
+
+// Q7. Code is Working
+
+// -----------------------------------
+// var time = +(prompt("Enter time in 24-hour format (e.g., 1900):"));
+
+// if (time >= 0 && time < 1200) {
+//   document.write("Good Morning");
+// } else if (time >= 1200 && time < 1700) {
+//   document.write("Good Afternoon");
+// } else if (time >= 1700 && time < 2100) {
+//   document.write("Good Evening");
+// } else if (time >= 2100 && time <= 2359) {
+//   document.write("Good Night");
+// } else {
+//   document.write("Invalid time format. Please enter between 0000 to 2359");
+// }
+
+// ---------------------------------------------------------------------
 
 // ---------------------------------------------------------------------
 
